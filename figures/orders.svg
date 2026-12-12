@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="494" viewBox="0 0 1120 494" role="img" aria-labelledby="title description">
+<title id="title">Six different orders, six different prime divisors</title>
+<desc id="description">Each row selects one prime r dividing 3⁷²⁹ + 1. The order of 3 modulo r divides r − 1.</desc>
+<rect width="1120" height="494" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">Six different orders, six different prime divisors</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">Each row selects one prime r dividing 3⁷²⁹ + 1. The order of 3 modulo r divides r − 1.</text>
+<text x="144.00" y="128.00" font-size="16" text-anchor="end" font-weight="700" fill="#132e42">Order of 3</text>
+<text x="186.00" y="128.00" font-size="16" text-anchor="start" font-weight="700" fill="#132e42">Prime size on a logarithmic scale</text>
+<text x="880.00" y="128.00" font-size="16" text-anchor="end" font-weight="700" fill="#132e42">Prime r</text>
+<text x="1070.00" y="128.00" font-size="16" text-anchor="end" font-weight="700" fill="#132e42">(r − 1) / order</text>
+<path d="M186.00,149.00 L186.00,418.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="186.00" y="442.00" font-size="15" text-anchor="middle" font-weight="400" fill="#496273">1</text>
+<path d="M318.00,149.00 L318.00,418.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="318.00" y="442.00" font-size="15" text-anchor="middle" font-weight="400" fill="#496273">10</text>
+<path d="M450.00,149.00 L450.00,418.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="450.00" y="442.00" font-size="15" text-anchor="middle" font-weight="400" fill="#496273">100</text>
+<path d="M582.00,149.00 L582.00,418.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="582.00" y="442.00" font-size="15" text-anchor="middle" font-weight="400" fill="#496273">1,000</text>
+<path d="M714.00,149.00 L714.00,418.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="714.00" y="442.00" font-size="15" text-anchor="middle" font-weight="400" fill="#496273">10,000</text>
+<text x="144.00" y="172.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">6</text>
+<path d="M186.00,167.00 L780.00,167.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,167.00 L297.55,167.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="297.55" cy="167.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="172.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">7</text>
+<text x="1070.00" y="172.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">1</text>
+<text x="144.00" y="217.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">18</text>
+<path d="M186.00,212.00 L780.00,212.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,212.00 L354.80,212.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="354.80" cy="212.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="217.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">19</text>
+<text x="1070.00" y="217.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">1</text>
+<text x="144.00" y="262.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">54</text>
+<path d="M186.00,257.00 L780.00,257.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,257.00 L752.11,257.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="752.11" cy="257.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="262.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">19,441</text>
+<text x="1070.00" y="262.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">360</text>
+<text x="144.00" y="307.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">162</text>
+<path d="M186.00,302.00 L780.00,302.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,302.00 L478.01,302.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="478.01" cy="302.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="307.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">163</text>
+<text x="1070.00" y="307.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">1</text>
+<text x="144.00" y="352.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">486</text>
+<path d="M186.00,347.00 L780.00,347.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,347.00 L540.75,347.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540.75" cy="347.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="352.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">487</text>
+<text x="1070.00" y="352.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">1</text>
+<text x="144.00" y="397.00" font-size="18" text-anchor="end" font-weight="700" fill="#132e42">1,458</text>
+<path d="M186.00,392.00 L780.00,392.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<path d="M186.00,392.00 L603.66,392.00" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="603.66" cy="392.00" r="8" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="880.00" y="397.00" font-size="18" text-anchor="end" font-weight="700" fill="#006e66">1,459</text>
+<text x="1070.00" y="397.00" font-size="18" text-anchor="end" font-weight="400" fill="#132e42">1</text>
+<text x="42.00" y="477.00" font-size="16" text-anchor="start" font-weight="400" fill="#496273">A seventh prime is 2. The order of 3 modulo 2 is 1. Other prime divisors can share an order.</text>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'PowerPlusOne.oldFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.countLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.fullBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.uniformBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.countOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.inOddPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.weightTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.cubeAdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Factors
+replaying Orders
+replaying Counts
+replaying Combined
+replaying Sharp
+replaying Application
+Kernel replay completed.
