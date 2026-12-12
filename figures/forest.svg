@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="536" viewBox="0 0 1120 536" role="img" aria-labelledby="title description">
+<title id="title">Four starting primes determine ten prime factors</title>
+<desc id="description">The fifth known unitary perfect number has four chains. An arrow from q to p means p divides q + 1.</desc>
+<rect width="1120" height="536" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">Four starting primes determine ten prime factors</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">The fifth known unitary perfect number has four chains. An arrow from q to p means p divides q + 1.</text>
+<text x="42.00" y="127.00" font-size="16" text-anchor="start" font-weight="700" fill="#132e42">Starting prime</text>
+<text x="424.00" y="127.00" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">First shift</text>
+<text x="742.00" y="127.00" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">Second shift</text>
+<text x="1078.00" y="127.00" font-size="16" text-anchor="end" font-weight="700" fill="#132e42">Final shift adds no prime</text>
+<path d="M42.00,139.00 L1078.00,139.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<rect x="61" y="160" width="90" height="44" rx="5" fill="#006e66"/>
+<text x="106.00" y="189.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">13</text>
+<path d="M164.00,187.00 L364.00,187.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,181.00 L364.00,187.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,193.00 L364.00,187.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="264.00" y="175.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">13 + 1 = 2 × 7</text>
+<rect x="379" y="160" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="424.00" y="189.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">7</text>
+<text x="1078.00" y="188.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">7 + 1 = 2 × 2 × 2</text>
+<path d="M42.00,221.00 L1078.00,221.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<rect x="61" y="242" width="90" height="44" rx="5" fill="#006e66"/>
+<text x="106.00" y="271.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">37</text>
+<path d="M164.00,269.00 L364.00,269.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,263.00 L364.00,269.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,275.00 L364.00,269.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="264.00" y="257.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">37 + 1 = 2 × 19</text>
+<rect x="379" y="242" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="424.00" y="271.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">19</text>
+<text x="1078.00" y="270.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">19 + 1 = 2 × 2 × 5</text>
+<path d="M42.00,303.00 L1078.00,303.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<rect x="61" y="324" width="90" height="44" rx="5" fill="#006e66"/>
+<text x="106.00" y="353.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">109</text>
+<path d="M164.00,351.00 L364.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,345.00 L364.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,357.00 L364.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="264.00" y="339.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">109 + 1 = 10 × 11</text>
+<rect x="379" y="324" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="424.00" y="353.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">11</text>
+<path d="M482.00,351.00 L682.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M674.00,345.00 L682.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M674.00,357.00 L682.00,351.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="582.00" y="339.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">11 + 1 = 4 × 3</text>
+<rect x="697" y="324" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="742.00" y="353.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">3</text>
+<text x="1078.00" y="352.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">3 + 1 = 2 × 2</text>
+<path d="M42.00,385.00 L1078.00,385.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<rect x="61" y="406" width="90" height="44" rx="5" fill="#006e66"/>
+<text x="106.00" y="435.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">313</text>
+<path d="M164.00,433.00 L364.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,427.00 L364.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M356.00,439.00 L364.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="264.00" y="421.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">313 + 1 = 2 × 157</text>
+<rect x="379" y="406" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="424.00" y="435.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">157</text>
+<path d="M482.00,433.00 L682.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M674.00,427.00 L682.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<path d="M674.00,439.00 L682.00,433.00" fill="none" stroke="#b84617" stroke-width="2" stroke-linecap="round"/>
+<text x="582.00" y="421.00" font-size="15" text-anchor="middle" font-weight="700" fill="#b84617">157 + 1 = 2 × 79</text>
+<rect x="697" y="406" width="90" height="44" rx="5" fill="#132e42"/>
+<text x="742.00" y="435.00" font-size="21" text-anchor="middle" font-weight="700" fill="#fbfcfa">79</text>
+<text x="1078.00" y="434.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">79 + 1 = 2 × 2 × 2 × 2 × 5</text>
+<path d="M42.00,470.00 L1078.00,470.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="42.00" y="509.00" font-size="16" text-anchor="start" font-weight="400" fill="#496273">The primes 2 and 5 belong to the fixed part. Only prime divisors outside that part appear as nodes.</text>
+</g>
+</svg>

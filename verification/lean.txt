@@ -1,0 +1,27 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ShiftSupport.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.occurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.rootOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.startPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.routeLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.routeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.uniqueRoute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.erase_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.higher' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.small_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftSupport.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SecondLinearBase.atLeastSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reach
+replaying Ledger
+replaying Paths
+replaying Ratio
+replaying Applications
+Kernel replay completed.
