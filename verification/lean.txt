@@ -1,0 +1,69 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Size
+Checking Support/Balance
+Checking Support/Cost
+Checking Support/Pool
+Checking Support/Case0
+Checking Support/Case1
+Checking Support/Case2
+Checking Support/Case3
+Checking Support/Case4
+Checking Support/Case5
+Checking Support/Case6
+Checking Support/Case7
+Checking Support/Case8
+Checking Support/Case9
+Checking Support/Case10
+Checking Support/Case11
+Checking Support/Case12
+Checking Support/Case13
+Checking Support/Case14
+Checking Support/Case15
+Checking Support/Case16
+Checking Support/Case17
+Checking Support/Case18
+Checking Support/Case19
+Checking Support/Case20
+Checking Support/Case21
+Checking Support/Case22
+Checking Support/Case23
+Checking Support/Case24
+Checking Support/Count
+Checking ThreeFree
+'Balance.prod_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoThreeCount.many_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitarySize.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitarySize.three_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Size
+replaying Support.Balance
+replaying Support.Cost
+replaying Support.Pool
+replaying Support.Case0
+replaying Support.Case1
+replaying Support.Case2
+replaying Support.Case3
+replaying Support.Case4
+replaying Support.Case5
+replaying Support.Case6
+replaying Support.Case7
+replaying Support.Case8
+replaying Support.Case9
+replaying Support.Case10
+replaying Support.Case11
+replaying Support.Case12
+replaying Support.Case13
+replaying Support.Case14
+replaying Support.Case15
+replaying Support.Case16
+replaying Support.Case17
+replaying Support.Case18
+replaying Support.Case19
+replaying Support.Case20
+replaying Support.Case21
+replaying Support.Case22
+replaying Support.Case23
+replaying Support.Case24
+replaying Support.Count
+replaying ThreeFree
+Kernel replay completed.

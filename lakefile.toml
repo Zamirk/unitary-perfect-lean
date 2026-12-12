@@ -1,0 +1,18 @@
+name = "unitarysize"
+version = "0.1.0"
+defaultTargets = ["ThreeFree"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Support"
+globs = ["Support.+"]
+
+[[lean_lib]]
+name = "Size"
+
+[[lean_lib]]
+name = "ThreeFree"

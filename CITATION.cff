@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository for the Lean development and credit prior contributions as listed in ATTRIBUTION.md."
+type: software
+title: "A weighted lower bound for unitary perfect numbers coprime to three"
+authors:
+  - family-names: Kahvedzic
+    given-names: Samir
+date-released: 2026-12-12
+repository-code: "https://github.com/Zamirk/unitary-size-lean"
+abstract: "A Lean proof of n > 10^11261 for unitary perfect numbers coprime to three. Includes a finite-set estimate, upstream prime counts, and independent arithmetic checks. Developed with OpenAI Codex."
+license: Apache-2.0

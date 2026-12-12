@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title description">
+<title id="title">Only 683 candidates fall below the cutoff</title>
+<desc id="description">Each block tests 4,096 consecutive values of i, starting at i = 0. For q = 6i + 1 we keep candidates with weight below 786,432.</desc>
+<rect width="1120" height="520" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">Only 683 candidates fall below the cutoff</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">Each block tests 4,096 consecutive values of i, starting at i = 0. For q = 6i + 1 we keep candidates with weight below 786,432.</text>
+<rect x="56" y="154.89999999999998" width="44" height="260.1" rx="5" fill="#006e66"/>
+<text x="78.00" y="143.90" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">289</text>
+<text x="78.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">0</text>
+<rect x="120" y="358.3" width="44" height="56.7" rx="5" fill="#006e66"/>
+<text x="142.00" y="347.30" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">63</text>
+<text x="142.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1</text>
+<rect x="184" y="369.1" width="44" height="45.9" rx="5" fill="#006e66"/>
+<text x="206.00" y="358.10" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">51</text>
+<text x="206.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">2</text>
+<rect x="248" y="371.8" width="44" height="43.2" rx="5" fill="#006e66"/>
+<text x="270.00" y="360.80" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">48</text>
+<text x="270.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">3</text>
+<rect x="312" y="379.9" width="44" height="35.1" rx="5" fill="#006e66"/>
+<text x="334.00" y="368.90" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">39</text>
+<text x="334.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">4</text>
+<rect x="376" y="387.1" width="44" height="27.900000000000002" rx="5" fill="#006e66"/>
+<text x="398.00" y="376.10" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">31</text>
+<text x="398.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">5</text>
+<rect x="440" y="402.4" width="44" height="12.6" rx="5" fill="#006e66"/>
+<text x="462.00" y="391.40" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">14</text>
+<text x="462.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">6</text>
+<rect x="504" y="391.6" width="44" height="23.400000000000002" rx="5" fill="#006e66"/>
+<text x="526.00" y="380.60" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">26</text>
+<text x="526.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">7</text>
+<rect x="568" y="396.1" width="44" height="18.900000000000002" rx="5" fill="#006e66"/>
+<text x="590.00" y="385.10" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">21</text>
+<text x="590.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">8</text>
+<rect x="632" y="399.7" width="44" height="15.3" rx="5" fill="#006e66"/>
+<text x="654.00" y="388.70" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">17</text>
+<text x="654.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">9</text>
+<rect x="696" y="398.8" width="44" height="16.2" rx="5" fill="#006e66"/>
+<text x="718.00" y="387.80" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">18</text>
+<text x="718.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">10</text>
+<rect x="760" y="400.6" width="44" height="14.4" rx="5" fill="#006e66"/>
+<text x="782.00" y="389.60" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">16</text>
+<text x="782.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">11</text>
+<rect x="824" y="402.4" width="44" height="12.6" rx="5" fill="#006e66"/>
+<text x="846.00" y="391.40" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">14</text>
+<text x="846.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">12</text>
+<rect x="888" y="405.1" width="44" height="9.9" rx="5" fill="#006e66"/>
+<text x="910.00" y="394.10" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">11</text>
+<text x="910.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">13</text>
+<rect x="952" y="408.7" width="44" height="6.3" rx="5" fill="#006e66"/>
+<text x="974.00" y="397.70" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">7</text>
+<text x="974.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">14</text>
+<rect x="1016" y="398.8" width="44" height="16.2" rx="5" fill="#006e66"/>
+<text x="1038.00" y="387.80" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">18</text>
+<text x="1038.00" y="444.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">15</text>
+<path d="M42.00,416.00 L1078.00,416.00" fill="none" stroke="#b4c7cf" stroke-width="1" stroke-linecap="round"/>
+<text x="1078.00" y="134.00" font-size="17" text-anchor="end" font-weight="700" fill="#132e42">Number of candidates retained in each block</text>
+<text x="1078.00" y="166.00" font-size="17" text-anchor="end" font-weight="400" fill="#496273">680 primes and 3 composites pass the sieve.</text>
+<text x="1078.00" y="197.00" font-size="17" text-anchor="end" font-weight="400" fill="#496273">Including extra candidates weakens the bound safely.</text>
+<text x="560.00" y="484.00" font-size="17" text-anchor="middle" font-weight="700" fill="#132e42">Block number</text>
+</g>
+</svg>
