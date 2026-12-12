@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 60
     env:
       MATHLIB_NO_CACHE_ON_UPDATE: "1"
-      LEAN_NUM_THREADS: "2"
+      LEAN_NUM_THREADS: "1"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -33,17 +33,57 @@ jobs:
       - name: Fetch pinned Mathlib and the required cache
         run: |
           lake update
-          lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' *.lean | sort -u)
+          lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' *.lean 0*/*.lean 03-size-bound/Support/*.lean | sort -u)
       - name: Build, check theorem axioms and replay the kernel
         run: |
+          grep -Fx '#print axioms PowerPlusOne.oldFactors' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.growth' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.fresh' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.level' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.divisor' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.countLevels' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.tailBound' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.fullBound' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.uniformBound' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.exception' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.countOrders' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.inOddPart' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.reserve' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.allOrders' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.combined' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.weightTriple' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.cubeAdds' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.sharpened' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.step' Audit.lean
+          grep -Fx '#print axioms PowerPlusOne.transfer' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.descent' Audit.lean
           grep -Fx '#print axioms ShiftSupport.generated' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.occurrence' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.rootOnly' Audit.lean
           grep -Fx '#print axioms ShiftSupport.parent' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.shrink' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.startPrime' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.routeLimit' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.routeIff' Audit.lean
           grep -Fx '#print axioms ShiftSupport.uniqueRoute' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.nonneg' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.cap' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.erase_le' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.linear' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.higher' Audit.lean
           grep -Fx '#print axioms SecondLinearBase.small_base' Audit.lean
+          grep -Fx '#print axioms ShiftSupport.interval' Audit.lean
+          grep -Fx '#print axioms SecondLinearBase.window' Audit.lean
           grep -Fx '#print axioms SecondLinearBase.pair' Audit.lean
           grep -Fx '#print axioms SecondLinearBase.atLeastSix' Audit.lean
+          grep -Fx '#print axioms Balance.prod_eq_two_mul' Audit.lean
+          grep -Fx '#print axioms Balance.restrictions' Audit.lean
+          grep -Fx '#print axioms NoThreeCount.many_simple' Audit.lean
+          grep -Fx '#print axioms UnitarySize.size' Audit.lean
+          grep -Fx '#print axioms UnitarySize.three_free' Audit.lean
           lake env bash verify.sh
-      - name: Cross-check exact values and reproduce both plots
+      - name: Check the arithmetic, reproduce six figures and validate the manifest
         run: |
-          python3 graphs.py
-          git diff --exit-code -- figures/
+          bash reproduce.sh
+          git diff --exit-code
+          sha256sum --check SHA256SUMS

@@ -1,6 +1,6 @@
 name = "unitaryperfect"
-version = "0.1.0"
-defaultTargets = ["Applications"]
+version = "0.2.0"
+defaultTargets = ["UnitaryPerfect"]
 
 [[require]]
 name = "mathlib"
@@ -8,16 +8,61 @@ git = "https://github.com/leanprover-community/mathlib4"
 rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[lean_lib]]
+name = "Factors"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
+name = "Orders"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
+name = "Counts"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
+name = "Combined"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
+name = "Application"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
+name = "Sharp"
+srcDir = "01-prime-orders"
+
+[[lean_lib]]
 name = "Reach"
+srcDir = "02-factor-structure"
 
 [[lean_lib]]
 name = "Ledger"
+srcDir = "02-factor-structure"
 
 [[lean_lib]]
 name = "Paths"
+srcDir = "02-factor-structure"
 
 [[lean_lib]]
 name = "Ratio"
+srcDir = "02-factor-structure"
 
 [[lean_lib]]
 name = "Applications"
+srcDir = "02-factor-structure"
+
+[[lean_lib]]
+name = "Support"
+globs = ["Support.+"]
+srcDir = "03-size-bound"
+
+[[lean_lib]]
+name = "Size"
+srcDir = "03-size-bound"
+
+[[lean_lib]]
+name = "ThreeFree"
+srcDir = "03-size-bound"
+
+[[lean_lib]]
+name = "UnitaryPerfect"

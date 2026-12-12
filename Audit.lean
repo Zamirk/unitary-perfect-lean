@@ -1,5 +1,25 @@
-import Applications
+import UnitaryPerfect
 
+#print axioms PowerPlusOne.oldFactors
+#print axioms PowerPlusOne.growth
+#print axioms PowerPlusOne.fresh
+#print axioms PowerPlusOne.level
+#print axioms PowerPlusOne.divisor
+#print axioms PowerPlusOne.countLevels
+#print axioms PowerPlusOne.tailBound
+#print axioms PowerPlusOne.fullBound
+#print axioms PowerPlusOne.uniformBound
+#print axioms PowerPlusOne.exception
+#print axioms PowerPlusOne.countOrders
+#print axioms PowerPlusOne.inOddPart
+#print axioms PowerPlusOne.reserve
+#print axioms PowerPlusOne.allOrders
+#print axioms PowerPlusOne.combined
+#print axioms PowerPlusOne.weightTriple
+#print axioms PowerPlusOne.cubeAdds
+#print axioms PowerPlusOne.sharpened
+#print axioms PowerPlusOne.step
+#print axioms PowerPlusOne.transfer
 #print axioms ShiftSupport.descent
 #print axioms ShiftSupport.generated
 #print axioms ShiftSupport.occurrence
@@ -20,3 +40,8 @@ import Applications
 #print axioms SecondLinearBase.window
 #print axioms SecondLinearBase.pair
 #print axioms SecondLinearBase.atLeastSix
+#print axioms Balance.prod_eq_two_mul
+#print axioms Balance.restrictions
+#print axioms NoThreeCount.many_simple
+#print axioms UnitarySize.size
+#print axioms UnitarySize.three_free

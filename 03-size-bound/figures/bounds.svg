@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="565" viewBox="0 0 1120 565" role="img" aria-labelledby="title description">
+<title id="title">The same prime count gives a larger lower bound</title>
+<desc id="description">Vertical axis shows the exponent e in n &gt; 10ᵉ. Each point uses the indicated number of odd primes occurring once.</desc>
+<rect width="1120" height="565" rx="16" fill="#fbfcfa"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="42.00" y="48.00" font-size="26" text-anchor="start" font-weight="700" fill="#132e42">The same prime count gives a larger lower bound</text>
+<text x="42.00" y="80.00" font-size="17" text-anchor="start" font-weight="400" fill="#496273">Vertical axis shows the exponent e in n &gt; 10ᵉ. Each point uses the indicated number of odd primes occurring once.</text>
+<path d="M125.00,462.00 L866.00,462.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="468.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">0</text>
+<path d="M125.00,407.00 L866.00,407.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="413.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">2,000</text>
+<path d="M125.00,352.00 L866.00,352.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="358.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">4,000</text>
+<path d="M125.00,297.00 L866.00,297.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="303.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">6,000</text>
+<path d="M125.00,242.00 L866.00,242.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="248.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">8,000</text>
+<path d="M125.00,187.00 L866.00,187.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="193.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">10,000</text>
+<path d="M125.00,132.00 L866.00,132.00" fill="none" stroke="#dce4e5" stroke-width="1" stroke-linecap="round"/>
+<text x="107.00" y="138.00" font-size="16" text-anchor="end" font-weight="400" fill="#496273">12,000</text>
+<path d="M125.00,394.76 L182.00,383.90" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M182.00,383.90 L239.00,372.87" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M239.00,372.87 L296.00,361.71" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M296.00,361.71 L353.00,350.43" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M353.00,350.43 L410.00,339.05" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M410.00,339.05 L467.00,327.58" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M467.00,327.58 L524.00,316.00" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M524.00,316.00 L581.00,304.31" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M581.00,304.31 L638.00,292.60" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M638.00,292.60 L695.00,280.77" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M695.00,280.77 L752.00,268.89" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M752.00,268.89 L809.00,256.93" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M809.00,256.93 L866.00,244.91" fill="none" stroke="#b84617" stroke-width="3" stroke-linecap="round"/>
+<path d="M125.00,389.76 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M182.00,378.90 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M239.00,367.87 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M296.00,356.71 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M353.00,345.43 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M410.00,334.05 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M467.00,322.58 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M524.00,311.00 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M581.00,299.31 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M638.00,287.60 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M695.00,275.77 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M752.00,263.89 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M809.00,251.93 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<path d="M866.00,239.91 l5,5 l-5,5 l-5,-5 Z" fill="#b84617" stroke="#fbfcfa" stroke-width="1"/>
+<text x="895.00" y="239.91" font-size="17" text-anchor="start" font-weight="700" fill="#b84617">Progression</text>
+<text x="895.00" y="267.91" font-size="23" text-anchor="start" font-weight="700" fill="#b84617">7,894</text>
+<path d="M125.00,363.08 L182.00,346.88" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M182.00,346.88 L239.00,330.66" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M239.00,330.66 L296.00,314.46" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M296.00,314.46 L353.00,298.24" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M353.00,298.24 L410.00,282.04" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M410.00,282.04 L467.00,265.81" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M467.00,265.81 L524.00,249.59" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M524.00,249.59 L581.00,233.39" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M581.00,233.39 L638.00,217.17" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M638.00,217.17 L695.00,200.97" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M695.00,200.97 L752.00,184.75" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M752.00,184.75 L809.00,168.55" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<path d="M809.00,168.55 L866.00,152.32" fill="none" stroke="#006e66" stroke-width="3" stroke-linecap="round"/>
+<circle cx="125.00" cy="363.08" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="182.00" cy="346.88" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="239.00" cy="330.66" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="296.00" cy="314.46" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="353.00" cy="298.24" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="410.00" cy="282.04" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="467.00" cy="265.81" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="524.00" cy="249.59" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="581.00" cy="233.39" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="638.00" cy="217.17" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="695.00" cy="200.97" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="752.00" cy="184.75" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="809.00" cy="168.55" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<circle cx="866.00" cy="152.32" r="5" fill="#006e66" stroke="#fbfcfa" stroke-width="1"/>
+<text x="895.00" y="147.32" font-size="17" text-anchor="start" font-weight="700" fill="#006e66">Weighted</text>
+<text x="895.00" y="175.32" font-size="23" text-anchor="start" font-weight="700" fill="#006e66">11,261</text>
+<text x="125.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">700</text>
+<text x="296.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1,000</text>
+<text x="410.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1,200</text>
+<text x="524.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1,400</text>
+<text x="638.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1,600</text>
+<text x="752.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">1,800</text>
+<text x="866.00" y="491.00" font-size="16" text-anchor="middle" font-weight="400" fill="#496273">2,000</text>
+<text x="495.00" y="523.00" font-size="16" text-anchor="middle" font-weight="700" fill="#132e42">Number of primes used</text>
+<text x="42.00" y="551.00" font-size="15" text-anchor="start" font-weight="400" fill="#496273">The endpoint uses the proved count of 2,000. Earlier points show what each calculation gives with fewer primes.</text>
+</g>
+</svg>

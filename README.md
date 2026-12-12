@@ -1,74 +1,51 @@
-# Two constraints on unitary perfect numbers
+# Unitary perfect numbers in Lean
 
 [![Lean verification](https://github.com/Zamirk/unitary-perfect-lean/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/Zamirk/unitary-perfect-lean/actions/workflows/verify.yml)
 
-**Four primes determine ten of the prime factors of a 24-digit number.** Start with $13,37,109,313$. At each prime $q$, factor $q+1$ and keep each prime except $2$ and $5$. Repeating this rule gives the diagram below.
+**How much can we learn about a number from the primes dividing it?** A positive integer $N$ is unitary perfect when its unitary divisors sum to $2N$. A divisor $d$ is unitary if it is coprime to $N/d$. For example, the unitary divisors of $60=2^2\cdot3\cdot5$ sum to $(1+4)(1+3)(1+5)=120$.
 
-![Four chains of primes. The roots 13, 37, 109 and 313 give 7, 19, 11 and 157. The last two continue to 3 and 79.](figures/forest.svg)
+[Erdős problem 1052](https://www.erdosproblems.com/1052) asks whether there are only finitely many such numbers. **That question remains open in this work.** These three chapters prove constraints on possible solutions.
 
-This example comes from the fifth known [unitary perfect number](https://oeis.org/A002827), $N=146361946186458562560000$. Two different arguments in Lean constrain the primes that can occur in numbers of this kind. **The finiteness question in [Erdős problem 1052](https://www.erdosproblems.com/1052) remains open.**
+## Read the results
 
-## 1. Recover the primes that occur once
+| Chapter | Result | Lean entry point |
+|---|---|---|
+| [01 · Prime orders](01-prime-orders/README.md) | Count distinct prime factors of $b^n+1$ from the odd factors of $n$. The example $3^{729}+1$ has at least seven. | [Order estimates](01-prime-orders/Application.lean) |
+| [02 · Factor structure](02-factor-structure/README.md) | Trace primes that occur once back to their sources. Under separate assumptions, bound the second smallest base with exponent one. | [Structural results](02-factor-structure/Applications.lean) |
+| [03 · Size without 3](03-size-bound/README.md) | If $3\nmid N$, the proof gives $N>10^{11261}$, so $N$ has at least 11,262 digits. | [Full size bound](03-size-bound/ThreeFree.lean) |
 
-A divisor $d$ of $N$ is unitary when $\gcd(d,N/d)=1$. For each prime power in $N$, a unitary divisor takes all of it or none. The sum of the unitary divisors is therefore
+## Why the questions fit together
 
-$$
-\sigma^*(N)=\prod_{p^e\parallel N}(1+p^e).
-$$
-
-A number is unitary perfect when this sum equals $2N$. For an even example, group the full power of 2 and all repeated odd prime powers into $b$. Write $u=\sigma^*(b)$ and let $S$ contain the remaining primes. Then
-
-$$
-u\prod_{p\in S}(1+p)=2b\prod_{p\in S}p.
-$$
-
-In our example, $b=2^{18}5^4$ and $u=(2^{18}+1)(5^4+1)=164102770$. The prime factors of $u$ outside $b$ are precisely the four starting primes.
-
-| What the equation forces | Lean proof |
-|---|---|
-| Starting at the primes of $u$ outside $b$ and following all allowed shifts gives exactly $S$. | [`generated`](Reach.lean) |
-| Each prime occurs once on the left. It comes from $u$ or one unique parent $q$ with $p\mid q+1$. | [`occurrence`, `rootOnly`, `parent`](Ledger.lean) |
-| The root $r$ and depth $d$ of each prime $p$ are unique. Also $2^d(p-1)\le r-1$, so $2^{d+1}<u$. | [`uniqueRoute`, `shrink`, `routeLimit`](Paths.lean) |
-
-The theorems use the product equation directly. They also work with arbitrary positive $u$ satisfying that equation, without assuming $u=\sigma^*(b)$.
-
-## 2. Find a second small base
-
-This result uses different assumptions. Let $s$ be a finite set of natural numbers, each either 2 or at least 7. Let the exponents $e(t)$ be positive on $s$, with $e(2)\ge4$. Suppose
+For each prime power in the factorization of $N$, a unitary divisor takes all of it or none. Thus
 
 $$
-\prod_{t\in s}(1+t^{e(t)})=2\prod_{t\in s}t^{e(t)}.
+\prod_{p^e\parallel N}(1+p^e)=2N.
 $$
 
-**Exclude any one base $q$.** Let $m$ count the remaining bases other than 2 whose exponent is one. [`small_base`](Ratio.lean) guarantees one of these bases $r$ satisfies
+Chapter 1 examines one factor on the left. Chapter 2 uses the balance between the two sides. In the example below, four starting primes account for ten primes occurring once in a known 24-digit unitary perfect number.
 
-$$
-7r\le17m.
-$$
+![Four starting primes and their six descendants in a unitary perfect number.](02-factor-structure/figures/forest.svg)
 
-For example, if $m=21$ then $r\le51$. The next plot illustrates the bound by varying the proposed minimum $B$. Each dot represents an upper bound on the product of the ratios $1+t^{-e(t)}$. Values below 2 contradict the equation.
+Chapter 3 studies the size of a hypothetical solution with no factor of 3. It builds on an earlier 2,000-prime estimate. [Nawaf Mujtaba reports a stronger computational bound](https://doi.org/10.5281/zenodo.24767217). Our contribution is a Lean derivation with explicit arithmetic and a checked set of cases. The three chapters share a build and can be read independently.
 
-![For 21 eligible bases the product bound equals 2 at B equal to 51 and falls below 2 for larger B.](figures/window.svg)
+## Verify the proofs
 
-[Applications.lean](Applications.lean) gives both requested steps, a bound on the second smallest base with exponent one, and a count of at least six such bases when the bases are prime. The 24-digit example above includes 3 and 5, so it only illustrates the first result.
+[UnitaryPerfect.lean](UnitaryPerfect.lean) imports the three chapters. [Audit.lean](Audit.lean) lists 45 named checks. The [verification script](verify.sh) compiles 42 chapter modules and the combined import, checks their selected theorems for the expected axioms and replays all 43 modules through the kernel.
 
-## Scope and sources
+From a clean checkout with Elan, Git, Bash and Python 3.10 or later, run
 
-The [proof guide](Proof.md) explains the arguments. These results address two separate hypotheses proposed by @bennybuoy. [Submission #268817](https://github.com/lefttosolve2/open-math-agents/pull/268817) concerns the reachable primes. [Submission #268851](https://github.com/lefttosolve2/open-math-agents/pull/268851) improves the requested $r\le8M$ to $r\le17m/7$, where $M$ counts every base other than 2 and $m\le M$. See [attribution and prior work](ATTRIBUTION.md) for the exact statements and limitations.
-
-## Reproduce the checks
-
-Use [Elan](https://github.com/leanprover/elan), Bash and Python 3. The toolchain is Lean 4.33.1 with the Mathlib revision in [lakefile.toml](lakefile.toml).
-
-```bash
-export MATHLIB_NO_CACHE_ON_UPDATE=1
+```sh
 lake update
-lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' *.lean | sort -u)
+lake exe cache get $(sed -n 's/^import \(Mathlib.*\)/\1/p' *.lean 0*/*.lean 03-size-bound/Support/*.lean | sort -u)
 lake env bash verify.sh
-python3 graphs.py
-git diff --exit-code -- figures/
+bash reproduce.sh
+git diff --exit-code
 ```
 
-[The workflow](.github/workflows/verify.yml) builds five modules from source, checks the axiom lists of all 20 named results and replays the modules with Lean’s kernel checker. [SHA256SUMS](SHA256SUMS) records the source files, figures and local verification log.
+The reproduction script independently checks the size calculation and regenerates six figures. Git checks that the tracked files are unchanged. [Recorded Lean output](verification/lean.txt) · [File checksums](SHA256SUMS)
 
-Developed by Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) with OpenAI Codex. No human peer review is claimed. Released under [Apache 2.0](LICENSE) with [upstream notices](NOTICE).
+## Sources and scope
+
+The three contributions to Left To Solve concern individual steps. [Prime factors](https://github.com/lefttosolve2/open-math-agents/pull/268590), [reachability](https://github.com/lefttosolve2/open-math-agents/pull/268817) and [a small base](https://github.com/lefttosolve2/open-math-agents/pull/268851) each have a separate review history. The size estimate is a companion result.
+
+Samir Kahvedzic ([@Zamirk](https://github.com/Zamirk)) with OpenAI Codex. [Attribution and prior work](ATTRIBUTION.md) · [Citation](CITATION.cff) · [Apache 2.0](LICENSE) · [Notices](NOTICE)

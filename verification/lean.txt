@@ -1,4 +1,67 @@
 Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking 01-prime-orders/Factors
+Checking 01-prime-orders/Orders
+Checking 01-prime-orders/Counts
+Checking 01-prime-orders/Combined
+Checking 01-prime-orders/Sharp
+Checking 01-prime-orders/Application
+Checking 02-factor-structure/Reach
+Checking 02-factor-structure/Ledger
+Checking 02-factor-structure/Paths
+Checking 02-factor-structure/Ratio
+Checking 02-factor-structure/Applications
+Checking 03-size-bound/Size
+Checking 03-size-bound/Support/Balance
+Checking 03-size-bound/Support/Cost
+Checking 03-size-bound/Support/Pool
+Checking 03-size-bound/Support/Case0
+Checking 03-size-bound/Support/Case1
+Checking 03-size-bound/Support/Case2
+Checking 03-size-bound/Support/Case3
+Checking 03-size-bound/Support/Case4
+Checking 03-size-bound/Support/Case5
+Checking 03-size-bound/Support/Case6
+Checking 03-size-bound/Support/Case7
+Checking 03-size-bound/Support/Case8
+Checking 03-size-bound/Support/Case9
+Checking 03-size-bound/Support/Case10
+Checking 03-size-bound/Support/Case11
+Checking 03-size-bound/Support/Case12
+Checking 03-size-bound/Support/Case13
+Checking 03-size-bound/Support/Case14
+Checking 03-size-bound/Support/Case15
+Checking 03-size-bound/Support/Case16
+Checking 03-size-bound/Support/Case17
+Checking 03-size-bound/Support/Case18
+Checking 03-size-bound/Support/Case19
+Checking 03-size-bound/Support/Case20
+Checking 03-size-bound/Support/Case21
+Checking 03-size-bound/Support/Case22
+Checking 03-size-bound/Support/Case23
+Checking 03-size-bound/Support/Case24
+Checking 03-size-bound/Support/Count
+Checking 03-size-bound/ThreeFree
+Checking ./UnitaryPerfect
+'PowerPlusOne.oldFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.countLevels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.tailBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.fullBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.uniformBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.countOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.inOddPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.weightTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.cubeAdds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.sharpened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PowerPlusOne.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShiftSupport.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShiftSupport.generated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ShiftSupport.occurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -19,9 +82,52 @@ Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c
 'SecondLinearBase.window' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SecondLinearBase.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'SecondLinearBase.atLeastSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.prod_eq_two_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance.restrictions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoThreeCount.many_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitarySize.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnitarySize.three_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Factors
+replaying Orders
+replaying Counts
+replaying Combined
+replaying Sharp
+replaying Application
 replaying Reach
 replaying Ledger
 replaying Paths
 replaying Ratio
 replaying Applications
+replaying Size
+replaying Support.Balance
+replaying Support.Cost
+replaying Support.Pool
+replaying Support.Case0
+replaying Support.Case1
+replaying Support.Case2
+replaying Support.Case3
+replaying Support.Case4
+replaying Support.Case5
+replaying Support.Case6
+replaying Support.Case7
+replaying Support.Case8
+replaying Support.Case9
+replaying Support.Case10
+replaying Support.Case11
+replaying Support.Case12
+replaying Support.Case13
+replaying Support.Case14
+replaying Support.Case15
+replaying Support.Case16
+replaying Support.Case17
+replaying Support.Case18
+replaying Support.Case19
+replaying Support.Case20
+replaying Support.Case21
+replaying Support.Case22
+replaying Support.Case23
+replaying Support.Case24
+replaying Support.Count
+replaying ThreeFree
+replaying UnitaryPerfect
 Kernel replay completed.
